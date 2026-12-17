@@ -52,3 +52,12 @@ The first three commands use deterministic tests or a frontend build. The last r
 ## Scope and privacy
 
 Local single-machine prototype. Use trusted, non-sensitive text PDFs only. No user authentication, durable storage or OCR. The server retains up to five uploads until eviction or restart. Clearing chat only clears the visible history. Typed local Q&A does not send the PDF to a cloud model. Optional browser dictation may use a browser service. An experimental OpenAI adapter is present but unverified and disabled by default. No cloud deployment is included.
+
+## Roadmap
+
+The local macOS app is the current release. The following items are planned. No hosted service is live.
+
+1. **Cloud demo** — Let visitors ask their own questions about a pre-indexed sample handbook without installing the app. Validate a supported cloud model and embedding provider against the local baseline. Keep local mode as the default.
+2. **Usage and privacy controls** — Keep credentials on the server, cap requests and spending, and define retention rules before accepting public uploads.
+3. **Independent evaluation** — Freeze the retrieval settings, test on unseen PDFs, and review whether each cited passage actually supports the answer. Compare latency and per-query cost across modes.
+4. **PDF navigation and OCR** — Open the cited page with the supporting text highlighted, then add support for scanned documents.
