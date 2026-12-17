@@ -1,0 +1,2362 @@
+[
+  {
+    "size": 500,
+    "overlap": 0,
+    "k": 3,
+    "indexMs": 192,
+    "chunks": 12,
+    "hits": 11,
+    "rows": [
+      {
+        "question": "When does the studio open on weekdays?",
+        "expected": [
+          1
+        ],
+        "pages": [
+          3,
+          1,
+          1
+        ],
+        "allPages": true
+      },
+      {
+        "question": "What time does the front desk close on Saturday?",
+        "expected": [
+          1
+        ],
+        "pages": [
+          3,
+          1,
+          6
+        ],
+        "allPages": true
+      },
+      {
+        "question": "What is the standard monthly membership fee?",
+        "expected": [
+          2
+        ],
+        "pages": [
+          2,
+          3,
+          5
+        ],
+        "allPages": true
+      },
+      {
+        "question": "How much does it cost to replace a lost membership card?",
+        "expected": [
+          2
+        ],
+        "pages": [
+          3,
+          2,
+          5
+        ],
+        "allPages": true
+      },
+      {
+        "question": "How many people fit in the Cedar meeting room?",
+        "expected": [
+          3
+        ],
+        "pages": [
+          3,
+          6,
+          6
+        ],
+        "allPages": true
+      },
+      {
+        "question": "How early must I cancel a room reservation?",
+        "expected": [
+          3
+        ],
+        "pages": [
+          6,
+          3,
+          6
+        ],
+        "allPages": true
+      },
+      {
+        "question": "How long may I keep a borrowed camera?",
+        "expected": [
+          4
+        ],
+        "pages": [
+          5,
+          3,
+          5
+        ],
+        "allPages": false
+      },
+      {
+        "question": "What is the daily penalty for returning a camera late?",
+        "expected": [
+          4
+        ],
+        "pages": [
+          5,
+          3,
+          6
+        ],
+        "allPages": false
+      },
+      {
+        "question": "How much is a color print per page?",
+        "expected": [
+          5
+        ],
+        "pages": [
+          5,
+          2,
+          1
+        ],
+        "allPages": true
+      },
+      {
+        "question": "Where is the print lab?",
+        "expected": [
+          5
+        ],
+        "pages": [
+          5,
+          6,
+          5
+        ],
+        "allPages": true
+      },
+      {
+        "question": "Which bus serves the studio?",
+        "expected": [
+          6
+        ],
+        "pages": [
+          6,
+          6,
+          1
+        ],
+        "allPages": true
+      },
+      {
+        "question": "Where can I leave my bicycle?",
+        "expected": [
+          6
+        ],
+        "pages": [
+          6,
+          1,
+          6
+        ],
+        "allPages": true
+      },
+      {
+        "question": "What does a day pass cost and how many people can Birch seat?",
+        "expected": [
+          2,
+          3
+        ],
+        "pages": [
+          3,
+          3,
+          6
+        ],
+        "allPages": false
+      },
+      {
+        "question": "What bus stops outside and what time does the studio open on weekdays?",
+        "expected": [
+          6,
+          1
+        ],
+        "pages": [
+          6,
+          1,
+          6
+        ],
+        "allPages": true
+      },
+      {
+        "question": "Who founded Harbor Studio?",
+        "expected": [],
+        "pages": [
+          5,
+          6,
+          1
+        ],
+        "allPages": true
+      },
+      {
+        "question": "What is the Wi-Fi password?",
+        "expected": [],
+        "pages": [
+          2,
+          1,
+          6
+        ],
+        "allPages": true
+      },
+      {
+        "question": "How much is a coffee at the cafe?",
+        "expected": [],
+        "pages": [
+          6,
+          5,
+          1
+        ],
+        "allPages": true
+      },
+      {
+        "question": "What is the studio's phone number?",
+        "expected": [],
+        "pages": [
+          5,
+          6,
+          2
+        ],
+        "allPages": true
+      }
+    ]
+  },
+  {
+    "size": 500,
+    "overlap": 0,
+    "k": 4,
+    "indexMs": 192,
+    "chunks": 12,
+    "hits": 13,
+    "rows": [
+      {
+        "question": "When does the studio open on weekdays?",
+        "expected": [
+          1
+        ],
+        "pages": [
+          3,
+          1,
+          1,
+          6
+        ],
+        "allPages": true
+      },
+      {
+        "question": "What time does the front desk close on Saturday?",
+        "expected": [
+          1
+        ],
+        "pages": [
+          3,
+          1,
+          6,
+          1
+        ],
+        "allPages": true
+      },
+      {
+        "question": "What is the standard monthly membership fee?",
+        "expected": [
+          2
+        ],
+        "pages": [
+          2,
+          3,
+          5,
+          5
+        ],
+        "allPages": true
+      },
+      {
+        "question": "How much does it cost to replace a lost membership card?",
+        "expected": [
+          2
+        ],
+        "pages": [
+          3,
+          2,
+          5,
+          2
+        ],
+        "allPages": true
+      },
+      {
+        "question": "How many people fit in the Cedar meeting room?",
+        "expected": [
+          3
+        ],
+        "pages": [
+          3,
+          6,
+          6,
+          1
+        ],
+        "allPages": true
+      },
+      {
+        "question": "How early must I cancel a room reservation?",
+        "expected": [
+          3
+        ],
+        "pages": [
+          6,
+          3,
+          6,
+          1
+        ],
+        "allPages": true
+      },
+      {
+        "question": "How long may I keep a borrowed camera?",
+        "expected": [
+          4
+        ],
+        "pages": [
+          5,
+          3,
+          5,
+          4
+        ],
+        "allPages": true
+      },
+      {
+        "question": "What is the daily penalty for returning a camera late?",
+        "expected": [
+          4
+        ],
+        "pages": [
+          5,
+          3,
+          6,
+          4
+        ],
+        "allPages": true
+      },
+      {
+        "question": "How much is a color print per page?",
+        "expected": [
+          5
+        ],
+        "pages": [
+          5,
+          2,
+          1,
+          5
+        ],
+        "allPages": true
+      },
+      {
+        "question": "Where is the print lab?",
+        "expected": [
+          5
+        ],
+        "pages": [
+          5,
+          6,
+          5,
+          1
+        ],
+        "allPages": true
+      },
+      {
+        "question": "Which bus serves the studio?",
+        "expected": [
+          6
+        ],
+        "pages": [
+          6,
+          6,
+          1,
+          5
+        ],
+        "allPages": true
+      },
+      {
+        "question": "Where can I leave my bicycle?",
+        "expected": [
+          6
+        ],
+        "pages": [
+          6,
+          1,
+          6,
+          5
+        ],
+        "allPages": true
+      },
+      {
+        "question": "What does a day pass cost and how many people can Birch seat?",
+        "expected": [
+          2,
+          3
+        ],
+        "pages": [
+          3,
+          3,
+          6,
+          6
+        ],
+        "allPages": false
+      },
+      {
+        "question": "What bus stops outside and what time does the studio open on weekdays?",
+        "expected": [
+          6,
+          1
+        ],
+        "pages": [
+          6,
+          1,
+          6,
+          3
+        ],
+        "allPages": true
+      },
+      {
+        "question": "Who founded Harbor Studio?",
+        "expected": [],
+        "pages": [
+          5,
+          6,
+          1,
+          3
+        ],
+        "allPages": true
+      },
+      {
+        "question": "What is the Wi-Fi password?",
+        "expected": [],
+        "pages": [
+          2,
+          1,
+          6,
+          3
+        ],
+        "allPages": true
+      },
+      {
+        "question": "How much is a coffee at the cafe?",
+        "expected": [],
+        "pages": [
+          6,
+          5,
+          1,
+          5
+        ],
+        "allPages": true
+      },
+      {
+        "question": "What is the studio's phone number?",
+        "expected": [],
+        "pages": [
+          5,
+          6,
+          2,
+          6
+        ],
+        "allPages": true
+      }
+    ]
+  },
+  {
+    "size": 500,
+    "overlap": 0,
+    "k": 5,
+    "indexMs": 192,
+    "chunks": 12,
+    "hits": 13,
+    "rows": [
+      {
+        "question": "When does the studio open on weekdays?",
+        "expected": [
+          1
+        ],
+        "pages": [
+          3,
+          1,
+          1,
+          6,
+          6
+        ],
+        "allPages": true
+      },
+      {
+        "question": "What time does the front desk close on Saturday?",
+        "expected": [
+          1
+        ],
+        "pages": [
+          3,
+          1,
+          6,
+          1,
+          6
+        ],
+        "allPages": true
+      },
+      {
+        "question": "What is the standard monthly membership fee?",
+        "expected": [
+          2
+        ],
+        "pages": [
+          2,
+          3,
+          5,
+          5,
+          6
+        ],
+        "allPages": true
+      },
+      {
+        "question": "How much does it cost to replace a lost membership card?",
+        "expected": [
+          2
+        ],
+        "pages": [
+          3,
+          2,
+          5,
+          2,
+          3
+        ],
+        "allPages": true
+      },
+      {
+        "question": "How many people fit in the Cedar meeting room?",
+        "expected": [
+          3
+        ],
+        "pages": [
+          3,
+          6,
+          6,
+          1,
+          1
+        ],
+        "allPages": true
+      },
+      {
+        "question": "How early must I cancel a room reservation?",
+        "expected": [
+          3
+        ],
+        "pages": [
+          6,
+          3,
+          6,
+          1,
+          3
+        ],
+        "allPages": true
+      },
+      {
+        "question": "How long may I keep a borrowed camera?",
+        "expected": [
+          4
+        ],
+        "pages": [
+          5,
+          3,
+          5,
+          4,
+          1
+        ],
+        "allPages": true
+      },
+      {
+        "question": "What is the daily penalty for returning a camera late?",
+        "expected": [
+          4
+        ],
+        "pages": [
+          5,
+          3,
+          6,
+          4,
+          2
+        ],
+        "allPages": true
+      },
+      {
+        "question": "How much is a color print per page?",
+        "expected": [
+          5
+        ],
+        "pages": [
+          5,
+          2,
+          1,
+          5,
+          3
+        ],
+        "allPages": true
+      },
+      {
+        "question": "Where is the print lab?",
+        "expected": [
+          5
+        ],
+        "pages": [
+          5,
+          6,
+          5,
+          1,
+          6
+        ],
+        "allPages": true
+      },
+      {
+        "question": "Which bus serves the studio?",
+        "expected": [
+          6
+        ],
+        "pages": [
+          6,
+          6,
+          1,
+          5,
+          2
+        ],
+        "allPages": true
+      },
+      {
+        "question": "Where can I leave my bicycle?",
+        "expected": [
+          6
+        ],
+        "pages": [
+          6,
+          1,
+          6,
+          5,
+          5
+        ],
+        "allPages": true
+      },
+      {
+        "question": "What does a day pass cost and how many people can Birch seat?",
+        "expected": [
+          2,
+          3
+        ],
+        "pages": [
+          3,
+          3,
+          6,
+          6,
+          1
+        ],
+        "allPages": false
+      },
+      {
+        "question": "What bus stops outside and what time does the studio open on weekdays?",
+        "expected": [
+          6,
+          1
+        ],
+        "pages": [
+          6,
+          1,
+          6,
+          3,
+          3
+        ],
+        "allPages": true
+      },
+      {
+        "question": "Who founded Harbor Studio?",
+        "expected": [],
+        "pages": [
+          5,
+          6,
+          1,
+          3,
+          4
+        ],
+        "allPages": true
+      },
+      {
+        "question": "What is the Wi-Fi password?",
+        "expected": [],
+        "pages": [
+          2,
+          1,
+          6,
+          3,
+          4
+        ],
+        "allPages": true
+      },
+      {
+        "question": "How much is a coffee at the cafe?",
+        "expected": [],
+        "pages": [
+          6,
+          5,
+          1,
+          5,
+          6
+        ],
+        "allPages": true
+      },
+      {
+        "question": "What is the studio's phone number?",
+        "expected": [],
+        "pages": [
+          5,
+          6,
+          2,
+          6,
+          1
+        ],
+        "allPages": true
+      }
+    ]
+  },
+  {
+    "size": 500,
+    "overlap": 50,
+    "k": 3,
+    "indexMs": 193,
+    "chunks": 12,
+    "hits": 11,
+    "rows": [
+      {
+        "question": "When does the studio open on weekdays?",
+        "expected": [
+          1
+        ],
+        "pages": [
+          3,
+          1,
+          1
+        ],
+        "allPages": true
+      },
+      {
+        "question": "What time does the front desk close on Saturday?",
+        "expected": [
+          1
+        ],
+        "pages": [
+          3,
+          1,
+          6
+        ],
+        "allPages": true
+      },
+      {
+        "question": "What is the standard monthly membership fee?",
+        "expected": [
+          2
+        ],
+        "pages": [
+          2,
+          3,
+          5
+        ],
+        "allPages": true
+      },
+      {
+        "question": "How much does it cost to replace a lost membership card?",
+        "expected": [
+          2
+        ],
+        "pages": [
+          3,
+          2,
+          5
+        ],
+        "allPages": true
+      },
+      {
+        "question": "How many people fit in the Cedar meeting room?",
+        "expected": [
+          3
+        ],
+        "pages": [
+          3,
+          6,
+          6
+        ],
+        "allPages": true
+      },
+      {
+        "question": "How early must I cancel a room reservation?",
+        "expected": [
+          3
+        ],
+        "pages": [
+          6,
+          3,
+          6
+        ],
+        "allPages": true
+      },
+      {
+        "question": "How long may I keep a borrowed camera?",
+        "expected": [
+          4
+        ],
+        "pages": [
+          5,
+          3,
+          5
+        ],
+        "allPages": false
+      },
+      {
+        "question": "What is the daily penalty for returning a camera late?",
+        "expected": [
+          4
+        ],
+        "pages": [
+          5,
+          3,
+          6
+        ],
+        "allPages": false
+      },
+      {
+        "question": "How much is a color print per page?",
+        "expected": [
+          5
+        ],
+        "pages": [
+          5,
+          2,
+          1
+        ],
+        "allPages": true
+      },
+      {
+        "question": "Where is the print lab?",
+        "expected": [
+          5
+        ],
+        "pages": [
+          5,
+          6,
+          5
+        ],
+        "allPages": true
+      },
+      {
+        "question": "Which bus serves the studio?",
+        "expected": [
+          6
+        ],
+        "pages": [
+          6,
+          6,
+          1
+        ],
+        "allPages": true
+      },
+      {
+        "question": "Where can I leave my bicycle?",
+        "expected": [
+          6
+        ],
+        "pages": [
+          6,
+          1,
+          6
+        ],
+        "allPages": true
+      },
+      {
+        "question": "What does a day pass cost and how many people can Birch seat?",
+        "expected": [
+          2,
+          3
+        ],
+        "pages": [
+          3,
+          3,
+          6
+        ],
+        "allPages": false
+      },
+      {
+        "question": "What bus stops outside and what time does the studio open on weekdays?",
+        "expected": [
+          6,
+          1
+        ],
+        "pages": [
+          6,
+          1,
+          6
+        ],
+        "allPages": true
+      },
+      {
+        "question": "Who founded Harbor Studio?",
+        "expected": [],
+        "pages": [
+          5,
+          6,
+          1
+        ],
+        "allPages": true
+      },
+      {
+        "question": "What is the Wi-Fi password?",
+        "expected": [],
+        "pages": [
+          2,
+          1,
+          6
+        ],
+        "allPages": true
+      },
+      {
+        "question": "How much is a coffee at the cafe?",
+        "expected": [],
+        "pages": [
+          6,
+          5,
+          1
+        ],
+        "allPages": true
+      },
+      {
+        "question": "What is the studio's phone number?",
+        "expected": [],
+        "pages": [
+          5,
+          6,
+          2
+        ],
+        "allPages": true
+      }
+    ]
+  },
+  {
+    "size": 500,
+    "overlap": 50,
+    "k": 4,
+    "indexMs": 193,
+    "chunks": 12,
+    "hits": 13,
+    "rows": [
+      {
+        "question": "When does the studio open on weekdays?",
+        "expected": [
+          1
+        ],
+        "pages": [
+          3,
+          1,
+          1,
+          6
+        ],
+        "allPages": true,
+        "answer": "The studio opens at 8 AM on weekdays.",
+        "cited": [
+          1
+        ],
+        "rankedPages": [
+          1,
+          2,
+          6,
+          6
+        ],
+        "ms": 950,
+        "check": true
+      },
+      {
+        "question": "What time does the front desk close on Saturday?",
+        "expected": [
+          1
+        ],
+        "pages": [
+          3,
+          1,
+          6,
+          1
+        ],
+        "allPages": true,
+        "answer": "On Saturdays, the front desk opens at 10 AM and closes at 4 PM.",
+        "cited": [
+          1
+        ],
+        "rankedPages": [
+          1,
+          3,
+          2,
+          3
+        ],
+        "ms": 385,
+        "check": true
+      },
+      {
+        "question": "What is the standard monthly membership fee?",
+        "expected": [
+          2
+        ],
+        "pages": [
+          2,
+          3,
+          5,
+          5
+        ],
+        "allPages": true,
+        "answer": "The standard monthly membership fee is $48",
+        "cited": [
+          2
+        ],
+        "rankedPages": [
+          2,
+          4,
+          5,
+          2
+        ],
+        "ms": 446,
+        "check": true
+      },
+      {
+        "question": "How much does it cost to replace a lost membership card?",
+        "expected": [
+          2
+        ],
+        "pages": [
+          3,
+          2,
+          5,
+          2
+        ],
+        "allPages": true,
+        "answer": "Each replacement card costs $6.",
+        "cited": [
+          2
+        ],
+        "rankedPages": [
+          2,
+          2,
+          5,
+          3
+        ],
+        "ms": 413,
+        "check": true
+      },
+      {
+        "question": "How many people fit in the Cedar meeting room?",
+        "expected": [
+          3
+        ],
+        "pages": [
+          3,
+          6,
+          6,
+          1
+        ],
+        "allPages": true,
+        "answer": "Six people fit in the Cedar meeting room",
+        "cited": [
+          3
+        ],
+        "rankedPages": [
+          3,
+          6,
+          3,
+          2
+        ],
+        "ms": 437,
+        "check": true
+      },
+      {
+        "question": "How early must I cancel a room reservation?",
+        "expected": [
+          3
+        ],
+        "pages": [
+          6,
+          3,
+          6,
+          1
+        ],
+        "allPages": true,
+        "answer": "at least four hours before the start time",
+        "cited": [
+          3
+        ],
+        "rankedPages": [
+          3,
+          3,
+          6,
+          2
+        ],
+        "ms": 432,
+        "check": true
+      },
+      {
+        "question": "How long may I keep a borrowed camera?",
+        "expected": [
+          4
+        ],
+        "pages": [
+          5,
+          3,
+          5,
+          4
+        ],
+        "allPages": true,
+        "answer": "Equipment loans Members can borrow a camera for three days.",
+        "cited": [
+          4
+        ],
+        "rankedPages": [
+          4,
+          1,
+          2,
+          5
+        ],
+        "ms": 379,
+        "check": true
+      },
+      {
+        "question": "What is the daily penalty for returning a camera late?",
+        "expected": [
+          4
+        ],
+        "pages": [
+          5,
+          3,
+          6,
+          4
+        ],
+        "allPages": true,
+        "answer": "The late fee for a camera is $5 per day.",
+        "cited": [
+          4
+        ],
+        "rankedPages": [
+          4,
+          5,
+          3,
+          3
+        ],
+        "ms": 464,
+        "check": true
+      },
+      {
+        "question": "How much is a color print per page?",
+        "expected": [
+          5
+        ],
+        "pages": [
+          5,
+          2,
+          1,
+          5
+        ],
+        "allPages": true,
+        "answer": "Color printing costs $0.40 per page.",
+        "cited": [
+          5
+        ],
+        "rankedPages": [
+          5,
+          5,
+          2,
+          1
+        ],
+        "ms": 433,
+        "check": true
+      },
+      {
+        "question": "Where is the print lab?",
+        "expected": [
+          5
+        ],
+        "pages": [
+          5,
+          6,
+          5,
+          1
+        ],
+        "allPages": true,
+        "answer": "Printing is on the second floor beside the supply closet.",
+        "cited": [
+          5
+        ],
+        "rankedPages": [
+          5,
+          5,
+          6,
+          1
+        ],
+        "ms": 435,
+        "check": true
+      },
+      {
+        "question": "Which bus serves the studio?",
+        "expected": [
+          6
+        ],
+        "pages": [
+          6,
+          6,
+          1,
+          5
+        ],
+        "allPages": true,
+        "answer": "Travel and parking Bus route 17 stops directly outside Harbor Studio.",
+        "cited": [
+          6
+        ],
+        "rankedPages": [
+          6,
+          6,
+          1,
+          2
+        ],
+        "ms": 431,
+        "check": true
+      },
+      {
+        "question": "Where can I leave my bicycle?",
+        "expected": [
+          6
+        ],
+        "pages": [
+          6,
+          1,
+          6,
+          5
+        ],
+        "allPages": true,
+        "answer": "Bicycle parking is in the covered courtyard.",
+        "cited": [
+          6
+        ],
+        "rankedPages": [
+          6,
+          4,
+          6,
+          1
+        ],
+        "ms": 435,
+        "check": true
+      },
+      {
+        "question": "What does a day pass cost and how many people can Birch seat?",
+        "expected": [
+          2,
+          3
+        ],
+        "pages": [
+          3,
+          3,
+          6,
+          6
+        ],
+        "allPages": false,
+        "answer": "A day pass costs $14 and covers one person during regular opening hours. The larger Birch meeting room seats twelve people and has a projector.",
+        "cited": [
+          2,
+          3
+        ],
+        "rankedPages": [
+          2,
+          2,
+          3,
+          3,
+          3,
+          6,
+          1,
+          3
+        ],
+        "ms": 849,
+        "check": true
+      },
+      {
+        "question": "What bus stops outside and what time does the studio open on weekdays?",
+        "expected": [
+          6,
+          1
+        ],
+        "pages": [
+          6,
+          1,
+          6,
+          3
+        ],
+        "allPages": true,
+        "answer": "Travel and parking Bus route 17 stops directly outside Harbor Studio. The studio opens at 8 AM on weekdays and closes at 7 PM.",
+        "cited": [
+          6,
+          1
+        ],
+        "rankedPages": [
+          6,
+          6,
+          5,
+          1,
+          1,
+          3,
+          3,
+          2
+        ],
+        "ms": 761,
+        "check": true
+      },
+      {
+        "question": "Who founded Harbor Studio?",
+        "expected": [],
+        "pages": [
+          5,
+          6,
+          1,
+          3
+        ],
+        "allPages": true,
+        "answer": "I couldn't find sufficient information in this document.",
+        "cited": [],
+        "rankedPages": [
+          6,
+          6,
+          1,
+          5
+        ],
+        "ms": 353,
+        "check": true
+      },
+      {
+        "question": "What is the Wi-Fi password?",
+        "expected": [],
+        "pages": [
+          2,
+          1,
+          6,
+          3
+        ],
+        "allPages": true,
+        "answer": "I couldn't find sufficient information in this document.",
+        "cited": [],
+        "rankedPages": [
+          2,
+          1,
+          6,
+          3
+        ],
+        "ms": 348,
+        "check": true
+      },
+      {
+        "question": "How much is a coffee at the cafe?",
+        "expected": [],
+        "pages": [
+          6,
+          5,
+          1,
+          5
+        ],
+        "allPages": true,
+        "answer": "I couldn't find sufficient information in this document.",
+        "cited": [],
+        "rankedPages": [
+          6,
+          5,
+          1,
+          5
+        ],
+        "ms": 589,
+        "check": true
+      },
+      {
+        "question": "What is the studio's phone number?",
+        "expected": [],
+        "pages": [
+          5,
+          6,
+          2,
+          6
+        ],
+        "allPages": true,
+        "answer": "I couldn't find sufficient information in this document.",
+        "cited": [],
+        "rankedPages": [
+          6,
+          6,
+          5,
+          1
+        ],
+        "ms": 39,
+        "check": true
+      }
+    ]
+  },
+  {
+    "size": 500,
+    "overlap": 50,
+    "k": 5,
+    "indexMs": 193,
+    "chunks": 12,
+    "hits": 13,
+    "rows": [
+      {
+        "question": "When does the studio open on weekdays?",
+        "expected": [
+          1
+        ],
+        "pages": [
+          3,
+          1,
+          1,
+          6,
+          6
+        ],
+        "allPages": true
+      },
+      {
+        "question": "What time does the front desk close on Saturday?",
+        "expected": [
+          1
+        ],
+        "pages": [
+          3,
+          1,
+          6,
+          1,
+          6
+        ],
+        "allPages": true
+      },
+      {
+        "question": "What is the standard monthly membership fee?",
+        "expected": [
+          2
+        ],
+        "pages": [
+          2,
+          3,
+          5,
+          5,
+          6
+        ],
+        "allPages": true
+      },
+      {
+        "question": "How much does it cost to replace a lost membership card?",
+        "expected": [
+          2
+        ],
+        "pages": [
+          3,
+          2,
+          5,
+          2,
+          3
+        ],
+        "allPages": true
+      },
+      {
+        "question": "How many people fit in the Cedar meeting room?",
+        "expected": [
+          3
+        ],
+        "pages": [
+          3,
+          6,
+          6,
+          1,
+          1
+        ],
+        "allPages": true
+      },
+      {
+        "question": "How early must I cancel a room reservation?",
+        "expected": [
+          3
+        ],
+        "pages": [
+          6,
+          3,
+          6,
+          1,
+          3
+        ],
+        "allPages": true
+      },
+      {
+        "question": "How long may I keep a borrowed camera?",
+        "expected": [
+          4
+        ],
+        "pages": [
+          5,
+          3,
+          5,
+          4,
+          1
+        ],
+        "allPages": true
+      },
+      {
+        "question": "What is the daily penalty for returning a camera late?",
+        "expected": [
+          4
+        ],
+        "pages": [
+          5,
+          3,
+          6,
+          4,
+          2
+        ],
+        "allPages": true
+      },
+      {
+        "question": "How much is a color print per page?",
+        "expected": [
+          5
+        ],
+        "pages": [
+          5,
+          2,
+          1,
+          5,
+          3
+        ],
+        "allPages": true
+      },
+      {
+        "question": "Where is the print lab?",
+        "expected": [
+          5
+        ],
+        "pages": [
+          5,
+          6,
+          5,
+          1,
+          6
+        ],
+        "allPages": true
+      },
+      {
+        "question": "Which bus serves the studio?",
+        "expected": [
+          6
+        ],
+        "pages": [
+          6,
+          6,
+          1,
+          5,
+          2
+        ],
+        "allPages": true
+      },
+      {
+        "question": "Where can I leave my bicycle?",
+        "expected": [
+          6
+        ],
+        "pages": [
+          6,
+          1,
+          6,
+          5,
+          5
+        ],
+        "allPages": true
+      },
+      {
+        "question": "What does a day pass cost and how many people can Birch seat?",
+        "expected": [
+          2,
+          3
+        ],
+        "pages": [
+          3,
+          3,
+          6,
+          6,
+          1
+        ],
+        "allPages": false
+      },
+      {
+        "question": "What bus stops outside and what time does the studio open on weekdays?",
+        "expected": [
+          6,
+          1
+        ],
+        "pages": [
+          6,
+          1,
+          6,
+          3,
+          3
+        ],
+        "allPages": true
+      },
+      {
+        "question": "Who founded Harbor Studio?",
+        "expected": [],
+        "pages": [
+          5,
+          6,
+          1,
+          3,
+          4
+        ],
+        "allPages": true
+      },
+      {
+        "question": "What is the Wi-Fi password?",
+        "expected": [],
+        "pages": [
+          2,
+          1,
+          6,
+          3,
+          4
+        ],
+        "allPages": true
+      },
+      {
+        "question": "How much is a coffee at the cafe?",
+        "expected": [],
+        "pages": [
+          6,
+          5,
+          1,
+          5,
+          6
+        ],
+        "allPages": true
+      },
+      {
+        "question": "What is the studio's phone number?",
+        "expected": [],
+        "pages": [
+          5,
+          6,
+          2,
+          6,
+          1
+        ],
+        "allPages": true
+      }
+    ]
+  },
+  {
+    "size": 1000,
+    "overlap": 100,
+    "k": 3,
+    "indexMs": 188,
+    "chunks": 6,
+    "hits": 14,
+    "rows": [
+      {
+        "question": "When does the studio open on weekdays?",
+        "expected": [
+          1
+        ],
+        "pages": [
+          1,
+          6,
+          3
+        ],
+        "allPages": true
+      },
+      {
+        "question": "What time does the front desk close on Saturday?",
+        "expected": [
+          1
+        ],
+        "pages": [
+          1,
+          6,
+          3
+        ],
+        "allPages": true
+      },
+      {
+        "question": "What is the standard monthly membership fee?",
+        "expected": [
+          2
+        ],
+        "pages": [
+          5,
+          2,
+          6
+        ],
+        "allPages": true
+      },
+      {
+        "question": "How much does it cost to replace a lost membership card?",
+        "expected": [
+          2
+        ],
+        "pages": [
+          2,
+          5,
+          3
+        ],
+        "allPages": true
+      },
+      {
+        "question": "How many people fit in the Cedar meeting room?",
+        "expected": [
+          3
+        ],
+        "pages": [
+          3,
+          6,
+          1
+        ],
+        "allPages": true
+      },
+      {
+        "question": "How early must I cancel a room reservation?",
+        "expected": [
+          3
+        ],
+        "pages": [
+          6,
+          3,
+          5
+        ],
+        "allPages": true
+      },
+      {
+        "question": "How long may I keep a borrowed camera?",
+        "expected": [
+          4
+        ],
+        "pages": [
+          5,
+          4,
+          2
+        ],
+        "allPages": true
+      },
+      {
+        "question": "What is the daily penalty for returning a camera late?",
+        "expected": [
+          4
+        ],
+        "pages": [
+          5,
+          6,
+          4
+        ],
+        "allPages": true
+      },
+      {
+        "question": "How much is a color print per page?",
+        "expected": [
+          5
+        ],
+        "pages": [
+          5,
+          3,
+          2
+        ],
+        "allPages": true
+      },
+      {
+        "question": "Where is the print lab?",
+        "expected": [
+          5
+        ],
+        "pages": [
+          5,
+          6,
+          4
+        ],
+        "allPages": true
+      },
+      {
+        "question": "Which bus serves the studio?",
+        "expected": [
+          6
+        ],
+        "pages": [
+          6,
+          1,
+          5
+        ],
+        "allPages": true
+      },
+      {
+        "question": "Where can I leave my bicycle?",
+        "expected": [
+          6
+        ],
+        "pages": [
+          6,
+          5,
+          3
+        ],
+        "allPages": true
+      },
+      {
+        "question": "What does a day pass cost and how many people can Birch seat?",
+        "expected": [
+          2,
+          3
+        ],
+        "pages": [
+          6,
+          3,
+          2
+        ],
+        "allPages": true
+      },
+      {
+        "question": "What bus stops outside and what time does the studio open on weekdays?",
+        "expected": [
+          6,
+          1
+        ],
+        "pages": [
+          6,
+          1,
+          3
+        ],
+        "allPages": true
+      },
+      {
+        "question": "Who founded Harbor Studio?",
+        "expected": [],
+        "pages": [
+          6,
+          5,
+          4
+        ],
+        "allPages": true
+      },
+      {
+        "question": "What is the Wi-Fi password?",
+        "expected": [],
+        "pages": [
+          5,
+          6,
+          4
+        ],
+        "allPages": true
+      },
+      {
+        "question": "How much is a coffee at the cafe?",
+        "expected": [],
+        "pages": [
+          5,
+          6,
+          2
+        ],
+        "allPages": true
+      },
+      {
+        "question": "What is the studio's phone number?",
+        "expected": [],
+        "pages": [
+          6,
+          5,
+          4
+        ],
+        "allPages": true
+      }
+    ]
+  },
+  {
+    "size": 1000,
+    "overlap": 100,
+    "k": 4,
+    "indexMs": 188,
+    "chunks": 6,
+    "hits": 14,
+    "rows": [
+      {
+        "question": "When does the studio open on weekdays?",
+        "expected": [
+          1
+        ],
+        "pages": [
+          1,
+          6,
+          3,
+          5
+        ],
+        "allPages": true
+      },
+      {
+        "question": "What time does the front desk close on Saturday?",
+        "expected": [
+          1
+        ],
+        "pages": [
+          1,
+          6,
+          3,
+          2
+        ],
+        "allPages": true
+      },
+      {
+        "question": "What is the standard monthly membership fee?",
+        "expected": [
+          2
+        ],
+        "pages": [
+          5,
+          2,
+          6,
+          3
+        ],
+        "allPages": true
+      },
+      {
+        "question": "How much does it cost to replace a lost membership card?",
+        "expected": [
+          2
+        ],
+        "pages": [
+          2,
+          5,
+          3,
+          4
+        ],
+        "allPages": true
+      },
+      {
+        "question": "How many people fit in the Cedar meeting room?",
+        "expected": [
+          3
+        ],
+        "pages": [
+          3,
+          6,
+          1,
+          2
+        ],
+        "allPages": true
+      },
+      {
+        "question": "How early must I cancel a room reservation?",
+        "expected": [
+          3
+        ],
+        "pages": [
+          6,
+          3,
+          5,
+          2
+        ],
+        "allPages": true
+      },
+      {
+        "question": "How long may I keep a borrowed camera?",
+        "expected": [
+          4
+        ],
+        "pages": [
+          5,
+          4,
+          2,
+          6
+        ],
+        "allPages": true
+      },
+      {
+        "question": "What is the daily penalty for returning a camera late?",
+        "expected": [
+          4
+        ],
+        "pages": [
+          5,
+          6,
+          4,
+          2
+        ],
+        "allPages": true
+      },
+      {
+        "question": "How much is a color print per page?",
+        "expected": [
+          5
+        ],
+        "pages": [
+          5,
+          3,
+          2,
+          6
+        ],
+        "allPages": true
+      },
+      {
+        "question": "Where is the print lab?",
+        "expected": [
+          5
+        ],
+        "pages": [
+          5,
+          6,
+          4,
+          3
+        ],
+        "allPages": true
+      },
+      {
+        "question": "Which bus serves the studio?",
+        "expected": [
+          6
+        ],
+        "pages": [
+          6,
+          1,
+          5,
+          3
+        ],
+        "allPages": true
+      },
+      {
+        "question": "Where can I leave my bicycle?",
+        "expected": [
+          6
+        ],
+        "pages": [
+          6,
+          5,
+          3,
+          4
+        ],
+        "allPages": true
+      },
+      {
+        "question": "What does a day pass cost and how many people can Birch seat?",
+        "expected": [
+          2,
+          3
+        ],
+        "pages": [
+          6,
+          3,
+          2,
+          5
+        ],
+        "allPages": true
+      },
+      {
+        "question": "What bus stops outside and what time does the studio open on weekdays?",
+        "expected": [
+          6,
+          1
+        ],
+        "pages": [
+          6,
+          1,
+          3,
+          5
+        ],
+        "allPages": true
+      },
+      {
+        "question": "Who founded Harbor Studio?",
+        "expected": [],
+        "pages": [
+          6,
+          5,
+          4,
+          1
+        ],
+        "allPages": true
+      },
+      {
+        "question": "What is the Wi-Fi password?",
+        "expected": [],
+        "pages": [
+          5,
+          6,
+          4,
+          3
+        ],
+        "allPages": true
+      },
+      {
+        "question": "How much is a coffee at the cafe?",
+        "expected": [],
+        "pages": [
+          5,
+          6,
+          2,
+          4
+        ],
+        "allPages": true
+      },
+      {
+        "question": "What is the studio's phone number?",
+        "expected": [],
+        "pages": [
+          6,
+          5,
+          4,
+          3
+        ],
+        "allPages": true
+      }
+    ]
+  },
+  {
+    "size": 1000,
+    "overlap": 100,
+    "k": 5,
+    "indexMs": 188,
+    "chunks": 6,
+    "hits": 14,
+    "rows": [
+      {
+        "question": "When does the studio open on weekdays?",
+        "expected": [
+          1
+        ],
+        "pages": [
+          1,
+          6,
+          3,
+          5,
+          2
+        ],
+        "allPages": true
+      },
+      {
+        "question": "What time does the front desk close on Saturday?",
+        "expected": [
+          1
+        ],
+        "pages": [
+          1,
+          6,
+          3,
+          2,
+          5
+        ],
+        "allPages": true
+      },
+      {
+        "question": "What is the standard monthly membership fee?",
+        "expected": [
+          2
+        ],
+        "pages": [
+          5,
+          2,
+          6,
+          3,
+          1
+        ],
+        "allPages": true
+      },
+      {
+        "question": "How much does it cost to replace a lost membership card?",
+        "expected": [
+          2
+        ],
+        "pages": [
+          2,
+          5,
+          3,
+          4,
+          6
+        ],
+        "allPages": true
+      },
+      {
+        "question": "How many people fit in the Cedar meeting room?",
+        "expected": [
+          3
+        ],
+        "pages": [
+          3,
+          6,
+          1,
+          2,
+          5
+        ],
+        "allPages": true
+      },
+      {
+        "question": "How early must I cancel a room reservation?",
+        "expected": [
+          3
+        ],
+        "pages": [
+          6,
+          3,
+          5,
+          2,
+          1
+        ],
+        "allPages": true
+      },
+      {
+        "question": "How long may I keep a borrowed camera?",
+        "expected": [
+          4
+        ],
+        "pages": [
+          5,
+          4,
+          2,
+          6,
+          3
+        ],
+        "allPages": true
+      },
+      {
+        "question": "What is the daily penalty for returning a camera late?",
+        "expected": [
+          4
+        ],
+        "pages": [
+          5,
+          6,
+          4,
+          2,
+          3
+        ],
+        "allPages": true
+      },
+      {
+        "question": "How much is a color print per page?",
+        "expected": [
+          5
+        ],
+        "pages": [
+          5,
+          3,
+          2,
+          6,
+          4
+        ],
+        "allPages": true
+      },
+      {
+        "question": "Where is the print lab?",
+        "expected": [
+          5
+        ],
+        "pages": [
+          5,
+          6,
+          4,
+          3,
+          1
+        ],
+        "allPages": true
+      },
+      {
+        "question": "Which bus serves the studio?",
+        "expected": [
+          6
+        ],
+        "pages": [
+          6,
+          1,
+          5,
+          3,
+          4
+        ],
+        "allPages": true
+      },
+      {
+        "question": "Where can I leave my bicycle?",
+        "expected": [
+          6
+        ],
+        "pages": [
+          6,
+          5,
+          3,
+          4,
+          2
+        ],
+        "allPages": true
+      },
+      {
+        "question": "What does a day pass cost and how many people can Birch seat?",
+        "expected": [
+          2,
+          3
+        ],
+        "pages": [
+          6,
+          3,
+          2,
+          5,
+          1
+        ],
+        "allPages": true
+      },
+      {
+        "question": "What bus stops outside and what time does the studio open on weekdays?",
+        "expected": [
+          6,
+          1
+        ],
+        "pages": [
+          6,
+          1,
+          3,
+          5,
+          2
+        ],
+        "allPages": true
+      },
+      {
+        "question": "Who founded Harbor Studio?",
+        "expected": [],
+        "pages": [
+          6,
+          5,
+          4,
+          1,
+          3
+        ],
+        "allPages": true
+      },
+      {
+        "question": "What is the Wi-Fi password?",
+        "expected": [],
+        "pages": [
+          5,
+          6,
+          4,
+          3,
+          2
+        ],
+        "allPages": true
+      },
+      {
+        "question": "How much is a coffee at the cafe?",
+        "expected": [],
+        "pages": [
+          5,
+          6,
+          2,
+          4,
+          3
+        ],
+        "allPages": true
+      },
+      {
+        "question": "What is the studio's phone number?",
+        "expected": [],
+        "pages": [
+          6,
+          5,
+          4,
+          3,
+          1
+        ],
+        "allPages": true
+      }
+    ]
+  }
+]

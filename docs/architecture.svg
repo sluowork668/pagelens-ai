@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 626" width="840" height="626" role="img" aria-labelledby="title desc">
+<title id="title">PageLens AI · Local architecture</title>
+<desc id="desc">A PDF goes from React to Express, then into an in-memory index. Each question reuses that index, retrieves evidence, and returns a locally generated answer and citations.</desc>
+<defs>
+  <marker id="tip" markerWidth="7" markerHeight="7" refX="5" refY="3" orient="auto"><path fill="#417969" d="M0 0L6 3L0 6Z"/></marker>
+  <style>
+    text{font:18px -apple-system,BlinkMacSystemFont,Arial,sans-serif;fill:#435f59;text-anchor:middle}
+    .label{font-size:15px;font-weight:700;letter-spacing:2px;fill:#166554;text-anchor:start}
+    .h{font-size:21px;font-weight:600;fill:#153c34}
+    .box{fill:#fff;stroke:#b2cec3;stroke-width:1.5}
+    .flow{stroke:#417969;stroke-width:2.4;fill:none;marker-end:url(#tip)}
+  </style>
+</defs>
+<rect width="840" height="626" rx="16" fill="#f4f8f5"/>
+<text x="34" y="42" class="label">01   /   UPLOAD AND INDEX</text>
+<rect class="box" x="32" y="67" width="214" height="115" rx="14"/>
+<text class="h" x="139" y="102">React workspace</text><text x="139" y="135">English text PDF</text><text x="139" y="159">Up to 10 MB</text>
+<path class="flow" d="M246 124H289"/>
+<rect class="box" x="294" y="67" width="230" height="115" rx="14"/>
+<text class="h" x="409" y="102">Express + LangChain</text><text x="409" y="135">Parse pages, split text</text><text x="409" y="159">Preserve page IDs</text>
+<path class="flow" d="M524 124H568"/>
+<rect x="573" y="67" width="235" height="115" rx="14" fill="#d8eee3"/>
+<text class="h" x="690" y="102">In-memory index</text><text x="690" y="135">Built on first question</text><text x="690" y="159">512-D Apple vectors</text>
+<path class="flow" d="M690 182V260"/>
+<text x="34" y="235" class="label">02   /   EACH QUESTION</text>
+<rect class="box" x="32" y="265" width="214" height="115" rx="14"/>
+<text class="h" x="139" y="301">Question</text><text x="139" y="333">Text + document ID</text><text x="139" y="357">One upload per ID</text>
+<path class="flow" d="M246 322H289"/>
+<rect class="box" x="294" y="265" width="230" height="115" rx="14"/>
+<text class="h" x="409" y="301">Query embedding</text><text x="409" y="333">Apple Natural</text><text x="409" y="357">Language</text>
+<path class="flow" d="M524 322H568"/>
+<rect class="box" x="573" y="265" width="235" height="115" rx="14"/>
+<text class="h" x="690" y="301">Hybrid retrieval</text><text x="690" y="333">Cosine + term overlap</text><text x="690" y="357">Top 4 per search</text>
+<path class="flow" d="M690 380V457"/>
+<text x="34" y="431" class="label">03   /   RETURN THE EVIDENCE</text>
+<rect class="box" x="573" y="462" width="235" height="121" rx="14"/>
+<text class="h" x="690" y="495">Local generation</text><text x="690" y="528">Apple Foundation</text><text x="690" y="552">Models</text>
+<path class="flow" d="M573 522H529"/>
+<rect class="box" x="294" y="462" width="230" height="121" rx="14"/>
+<text class="h" x="409" y="495">Evidence checks</text><text x="409" y="528">Validate IDs and</text><text x="409" y="552">numeric references</text>
+<path class="flow" d="M294 522H251"/>
+<rect fill="#154b40" x="32" y="462" width="214" height="121" rx="14"/>
+<text class="h" style="fill:white" x="139" y="495">Reader view</text><text style="fill:white" x="139" y="528">Cited answer or</text><text style="fill:white" x="139" y="552">insufficient evidence</text>
+</svg>
